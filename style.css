@@ -1,0 +1,79 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Indie+Flower&display=swap'); */
+body{
+    font-family:cursive ;
+    max-width: 100svw;
+    height: 100svh;
+    background-color: lightpink;
+}
+.recipes{
+    background-color: lightpink;
+    padding: 10px;
+    gap:10px;
+    display:grid;
+    grid-template-columns: repeat(auto-fill,minmax(350px,1fr));    
+}
+.recipes img{
+    width:300px;
+    border-radius: 20px;
+}
+.tags{
+   padding: 10px;
+   background-color:lightpink ;
+   display:flex;
+   flex-wrap: wrap;
+   gap:10px;
+   color:aliceblue;
+   border-radius: 20px;
+}
+.tag{
+    padding: 5px;
+    background-color:rgb(245, 245, 229);
+    border-radius: 20px;
+    color: rgba(149, 53, 85, 0.874);
+    font-weight: bold;
+    font-size: 17px;
+}
+.tag:hover{
+    cursor:pointer;
+    box-shadow: 0px 0px 10px gray;
+    transform: scale(0.9);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color:rgba(149, 53, 85, 0.874);
+    color: white;
+    border-radius: 20px;
+}
+form input{
+    padding: 15px;
+    width: 350px;
+    border-radius: 5px;
+    border: none;
+}
+form button{
+    padding: 15px;
+    border-radius: 5px;
+    background-color:rgb(245, 245, 229) ;
+    color:rgba(149, 53, 85, 0.874) ;
+    border: none;
+    font-weight: bold;
+}
+form button:hover{
+    background-color:lightpink;
+    color:rgb(245, 245, 229);
+    border: none;
+}
+form input:focus{
+    outline-color: rgba(149, 53, 85, 0.874);
+    outline-offset: 3.5px;
+}
+.recipe{
+    padding: 10px;
+    background-color: rgb(245, 245, 229);
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(113, 112, 112, 0.851);
+    color:rgba(149, 53, 85, 0.874);
+}
